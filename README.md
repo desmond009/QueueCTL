@@ -144,7 +144,6 @@ The integration tests drive the real CLI and cover a successful job, retries/DLQ
 ├── package.json
 ├── README.md
 ├── DECISIONS.md
-├── REVIEW_GUIDE.md
 ├── src/
 │   ├── cli.js
 │   ├── config.js
